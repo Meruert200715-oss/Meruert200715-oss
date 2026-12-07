@@ -4,12 +4,6 @@
 
 ---
 
-## 🛡️ TryHackMe Progress
-
-![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/ТВОЙ_НИК_НА_THM.png)
-
----
-
 ## 📜 Certifications
 
 ### 1. CCNA: Introduction to Networks — Cisco Networking Academy
@@ -17,9 +11,17 @@
 * **Credential ID:** `5d4de735-d477-404c-b97f-e988aa1f5e7a`
 * **Skills:** IPv4/IPv6 subnetting, OSI & TCP/IP models, Ethernet switching, Cisco IOS configuration.
 
-<img src="./ccna-intro-networks.png" width="550" alt="CCNA Certificate">
+<img src="./CCNA_Introduction_to_Networks_certificate_250476_astanait_edu_kz_page-0001.jpg" width="550" alt="CCNA Certificate">
 
 ---
 
-### 2. Pre Security Learning Path — TryHackMe *(In Progress)*
+### 2. Cybersecurity Essentials — Cisco Networking Academy
+* **Issued by:** Astana IT University | **Date:** February 2026
+* **Skills:** Network defense principles, access control, cryptography fundamentals, threat mitigation, endpoint security.
+
+<img src="./ИМЯ_ВТОРОГО_ФАЙЛА.jpg" width="550" alt="Cybersecurity Essentials Certificate">
+
+---
+
+### 3. Pre Security Learning Path — TryHackMe *(In Progress)*
 * **Skills:** Network fundamentals, HTTP/HTTPS, web application basics, Linux fundamentals.
