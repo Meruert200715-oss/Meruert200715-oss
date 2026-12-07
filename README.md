@@ -19,7 +19,7 @@
 * **Issued by:** Astana IT University | **Date:** February 2026
 * **Skills:** Network defense principles, access control, cryptography fundamentals, threat mitigation, endpoint security.
 
-<img src="./ИМЯ_ВТОРОГО_ФАЙЛА.jpg" width="550" alt="Cybersecurity Essentials Certificate">
+<img src="./Junior_Cybersecurity_Analyst_Career_Path_certificate_250476-astanait-edu-kz_b801e60f-0dcc-495a-aaa5-d066721cd4dc_page-0001.jpg" width="550" alt="Cybersecurity Essentials Certificate">
 
 ---
 
