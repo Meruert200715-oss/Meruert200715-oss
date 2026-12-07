@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Meruyert 👋
 
-<!--
-**Meruert200715-oss/Meruert200715-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year Cybersecurity student at **Astana IT University**, focusing on network security, Linux administration, and Python automation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛡️ TryHackMe Progress
+
+![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/ТВОЙ_НИК_НА_THM.png)
+
+---
+
+## 📜 Certifications
+
+### 1. CCNA: Introduction to Networks — Cisco Networking Academy
+* **Issued by:** Astana IT University | **Date:** October 2026
+* **Credential ID:** `5d4de735-d477-404c-b97f-e988aa1f5e7a`
+* **Skills:** IPv4/IPv6 subnetting, OSI & TCP/IP models, Ethernet switching, Cisco IOS configuration.
+
+<img src="./ccna-intro-networks.png" width="550" alt="CCNA Certificate">
+
+---
+
+### 2. Pre Security Learning Path — TryHackMe *(In Progress)*
+* **Skills:** Network fundamentals, HTTP/HTTPS, web application basics, Linux fundamentals.
